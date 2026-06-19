@@ -1,0 +1,30 @@
+{
+  "name": "brew-and-co-website",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Astro + Keystatic CMS marketing site template (demo: Brew & Co. coffee shop)",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/netlify": "^6.5.10",
+    "@astrojs/react": "^4.4.0",
+    "@keystatic/astro": "^5.0.5",
+    "@keystatic/core": "^0.5.49",
+    "@markdoc/markdoc": "^0.5.2",
+    "astro": "^5.14.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.13",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "tailwindcss": "^4.1.13",
+    "typescript": "^5.7.3"
+  }
+}
